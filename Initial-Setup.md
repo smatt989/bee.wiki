@@ -2,7 +2,7 @@
 
 2) download h2 here http://www.h2database.com/html/main.html
 
-3) pull down the project from git: https://github.com/smatt989/travel
+3) pull down the project from git: https://github.com/smatt989/bee
 
 4) to start the server for the first time:
     a) navigate to the root directory, type in "./sbt gen-idea"
