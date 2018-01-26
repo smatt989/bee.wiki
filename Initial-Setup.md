@@ -5,7 +5,7 @@
 3) pull down the project from git: https://github.com/smatt989/bee
 
 4) to start the server for the first time:
-    a) navigate to the root directory, type in "./sbt gen-idea"
+    a) navigate to the root directory, type in "sbt gen-idea"
     b) type in jetty:start. after a few seconds of compiling it will say something like: "Started @15180ms"
     c) open up a web browser.  to set up the db go to the following URL:
         http://localhost:8080/db/create-tables (creates the tables in an H2 db)
@@ -14,7 +14,7 @@ email: thomas.weng11@gmail.com
 password: some_sneaky_password
 you should get a user object back. You can see all the users you have created by going to http://localhost:8080/users in your browser
 
-5) to start the server in the future, go to the root directory, type in "./sbt", then type in "jetty:start"
+5) to start the server in the future, go to the root directory, type in "sbt", then type in "jetty:start"
 
 6) the front end code is all in /src/main/webapp
 
